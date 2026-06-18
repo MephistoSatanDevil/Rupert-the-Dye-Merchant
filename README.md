@@ -131,7 +131,7 @@ In addition to the methods above for removing individual components, you can com
 
 #### Special Acknowledgements to:
 
-- <a href="http://www.spellholdstudios.net/">Spellhold Studios</a> team for hosting the mod (<a href="http://www.shsforums.net">Forums</a>).
+- <a href="https://www.shsforums.net/">Spellhold Studios</a> team for hosting the mod.
 - Special thanks to <a href="http://www.shsforums.net/user/5803-miloch/">Miloch</a> and <a href="http://www.shsforums.net/user/9003-leomar/">Leomar</a> for help with bams, updating and... stuff. Y'know. Things.
 - Gwendolyne: French translation.
 - BWP Russian Textpack team: Russian translation.
